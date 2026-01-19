@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.tiu">
+
+    <!-- Rehber okuma izni (gerekli) -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <!-- (Opsiyonel) İnternet, gerekiyorsa -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="tiu"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true">
+
+        <!-- Flutter v2 embedding -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <!-- Ana Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/NormalTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <!-- Uygulamanın başlatılmasını sağlayan intent filter -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- (Opsiyonel) Splash/normal tema meta verisi – Flutter şablonlarında bulunur -->
+        <meta-data
+            android:name="io.flutter.embedding.android.NormalTheme"
+            android:resource="@style/NormalTheme" />
+    </application>
+
+    <!-- Android 11+ için rehbere erişimde ekstra "queries" GEREKMEZ.
+         (Sadece başka uygulamalar arandığında gerekir.) -->
+
+</manifest>

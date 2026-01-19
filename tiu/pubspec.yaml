@@ -1,0 +1,14 @@
+name: tiu
+description: TIU demo
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# Paket kullanmıyoruz. (dev_dependencies'ı da kaldırdık)
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
